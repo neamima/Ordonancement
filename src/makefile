@@ -5,7 +5,7 @@ SRCS = \
 	ord.c \
 	$(ALGO_DIR)/FIFO/FIFO.c \
 	$(ALGO_DIR)/RR/RR.c \
-	$(ALGO_DIR)/SJF/SJF.CC
+	$(ALGO_DIR)/SJF/SJF.c
 
 OBJS = $(SRCS:.c=.o)
 
